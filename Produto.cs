@@ -10,7 +10,7 @@ namespace Abstracao
         public double Preco;
         public int QuantidadeEmEstoque;
 
-        public void ExibirInformacoes()
+        public void ExibirInformacoesProduto()
         {
             Console.WriteLine($"Nome: {Nome} - R${Preco}");
             Console.WriteLine($"Quantidade em estoque: {QuantidadeEmEstoque}");
